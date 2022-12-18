@@ -17,8 +17,12 @@ It consist of two components
 ## Architecture of .NET Application
 A .NET application is build of classes. These application collaborate and give you a desired functionality
 
-**Class** - a container that has data(also called as attributed) and functions(also called as method).
-**Data/Attribute** represent state of application.
-**Function/Methods** are behavior. They execute code and do things for us.
+* **Class** - a container that has data(also called as attributed) and functions(also called as method). Each class is responsible for a piece of functionality.
+* **Data/Attribute** represent state of application.
+* **Function/Methods** are behavior. They execute code and do things for us.
+* **Namespace** used to wrap or scope classes under a name. It is a container of related classes.
+* **Assembly **(DLL or EXE) is container for related namespaces. Physically it is a file on the disk. It is an executable or linkable.
+* **Application** is built of one or multiple assemblies. This is an executable.
+
 
 
