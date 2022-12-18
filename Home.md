@@ -24,5 +24,5 @@ A .NET application is build of classes. These application collaborate and give y
 * **Assembly **(DLL or EXE) is container for related namespaces. Physically it is a file on the disk. It is an executable or linkable.
 * **Application** is built of one or multiple assemblies. This is an executable.
 
-
-
+## Creating Console Applications
+Open Visual Studio and go to New Project option. Then choose C#/Windows template and Console Application options. The name your project and set the location. Also choose the solution name and Hit OK to create project.
